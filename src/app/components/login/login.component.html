@@ -1,0 +1,41 @@
+<div class="row justify-content-center">
+
+    <div class="col-md-4">
+
+        <div class="card shadow">
+
+            <div class="card-body">
+
+                <h2 class="text-center mb-4">
+                    Login lector
+                </h2>
+
+                <div class="mb-3">
+                    <label>Usuario</label>
+                    <input
+                    type="text"
+                    class="form-control"
+                    [(ngModel)]="usuario">
+                </div>
+
+                <div class="mb-3">
+                    <label>Contraseña</label>
+                    <input
+                    type="password"
+                    class="form-control"
+                    [(ngModel)]="password">
+                </div>
+
+                <button
+                class="btn btn-primary w-100"
+                (click)="iniciarSesion()">
+                    Ingresar
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
